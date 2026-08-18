@@ -32,5 +32,4 @@ A clean and interactive native Android registration form application built with 
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/FahedHanouna/Registration-Form-App.git](https://github.com/FahedHanouna/Registration-Form-App.git)
-
+git clone https://github.com/FahedHanouna/Registration-Form-App.git
