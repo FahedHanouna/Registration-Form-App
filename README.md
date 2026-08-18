@@ -23,6 +23,10 @@ A clean and interactive native Android registration form application built with 
 * **Min SDK:** API 21+ (Android 5.0 Lollipop or higher)
 
 ---
+## ScreenShots
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fdcf25ae-5531-4a22-9875-8b43d49caa47" width="300" alt="App Screenshot"/>
+</p>
 
 ## 🚀 Getting Started
 
@@ -30,6 +34,3 @@ A clean and interactive native Android registration form application built with 
    ```bash
    git clone [https://github.com/FahedHanouna/Registration-Form-App.git](https://github.com/FahedHanouna/Registration-Form-App.git)
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/fdcf25ae-5531-4a22-9875-8b43d49caa47" width="300" alt="App Screenshot"/>
-</p>
