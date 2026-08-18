@@ -1,3 +1,4 @@
+<img width="1908" height="1020" alt="لقطة شاشة 2026-08-18 155829" src="https://github.com/user-attachments/assets/fdcf25ae-5531-4a22-9875-8b43d49caa47" />
 # 📱 Registration Form - Android Application
 
 A clean and interactive native Android registration form application built with **Java** and **XML** in **Android Studio**.
